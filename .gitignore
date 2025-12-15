@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+
+# Test
+.pytest_cache/
+
+# Project specific
+result/
