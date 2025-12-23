@@ -1,4 +1,4 @@
-# Bloom Filter Optimized Key-Value Store
+# Bloom Filter Optimized Key-Value Store Database
 
 ## Project Overview
 
